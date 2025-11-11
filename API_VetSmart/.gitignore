@@ -1,0 +1,65 @@
+#------------------------------------------------------------------------------
+# Archivos y Carpetas de Visual Studio/IDE
+#------------------------------------------------------------------------------
+## Carpeta de usuario de Visual Studio (ignorar solo la carpeta oculta .vs)
+.vs/
+# Archivos de configuración de usuario del proyecto
+*.suo
+
+# Carpeta de paquetes NuGet
+packages/
+
+# Archivos de caché generados por VS
+*.user
+*.log
+*.pdb
+*.sdf
+*.vssscc
+*.buildscc
+
+# Configuraciones de compilación y publicación
+*.publishproj
+*.pubxml
+*.build
+*.deploy
+
+# Archivos y carpetas de depuración/salida
+## Carpeta de salida de compilación (Debug, Release, etc.)
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+## Archivos de prueba
+TestResults/
+
+#------------------------------------------------------------------------------
+# Carpetas de Restauración de Paquetes
+#------------------------------------------------------------------------------
+# Paquetes NuGet restaurados localmente
+**/packages/*
+# Carpeta de restauraciones de paquetes de .NET (generalmente global, pero a veces local)
+.nuget/
+
+#------------------------------------------------------------------------------
+# Archivos de Proyecto
+#------------------------------------------------------------------------------
+# Archivos de metadatos de código
+*.resharper
+*.dotSettings
+# Archivos de caché específicos de .NET Core/5+
+.dotnet/
+# Archivos de bloqueo de paquetes (generalmente se ignoran, aunque a veces se incluyen)
+*.lock.json
+
+# Archivos de despliegue
+*.zip
+*.tar
+*.gz
+
+#------------------------------------------------------------------------------
+# Archivos de Sistema Operativo
+#------------------------------------------------------------------------------
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
